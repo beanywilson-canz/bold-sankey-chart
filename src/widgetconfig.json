@@ -1,0 +1,124 @@
+{
+  "widgetName": "SankeyChart",
+  "displayName": "Sankey Chart",
+  "guid": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+  "category": "Relationship",
+  "version": "1.0.0",
+  "srcFile": "src/sourcefile.js",
+  "dependencies": {
+    "scripts": [
+      "src/d3.min.js",
+      "src/d3-sankey.min.js"
+    ],
+    "styles": [
+      "style/sankey.css"
+    ]
+  },
+  "description": "Sankey diagram for visualising flow and relationships between nodes, with magnitude shown by link width.",
+  "dataFields": [
+    {
+      "displayName": "Source",
+      "valueType": "dimension",
+      "name": "Source",
+      "min": 1,
+      "max": 1,
+      "optional": false
+    },
+    {
+      "displayName": "Target",
+      "valueType": "dimension",
+      "name": "Target",
+      "min": 1,
+      "max": 1,
+      "optional": false
+    },
+    {
+      "displayName": "Value",
+      "valueType": "measure",
+      "name": "Value",
+      "min": 1,
+      "max": 1,
+      "optional": false
+    }
+  ],
+  "functionalities": [
+    {
+      "header": "Basic Settings",
+      "properties": [
+        {
+          "displayName": "Node Width",
+          "controlType": "enumeration",
+          "name": "nodeWidth",
+          "defaultValue": "20",
+          "listItems": ["10", "20", "30"]
+        },
+        {
+          "displayName": "Node Padding",
+          "controlType": "enumeration",
+          "name": "nodePadding",
+          "defaultValue": "10",
+          "listItems": ["5", "10", "20"]
+        },
+        {
+          "displayName": "Show Labels",
+          "controlType": "bool",
+          "name": "showLabels",
+          "defaultValue": "true"
+        },
+        {
+          "displayName": "Align Nodes",
+          "controlType": "enumeration",
+          "name": "nodeAlign",
+          "defaultValue": "Left",
+          "listItems": ["Left", "Right", "Center", "Justify"]
+        }
+      ]
+    },
+    {
+      "header": "Color Settings",
+      "properties": [
+        {
+          "displayName": "Node Color 1",
+          "controlType": "color",
+          "name": "color1",
+          "defaultValue": "#61dc3f"
+        },
+        {
+          "displayName": "Node Color 2",
+          "controlType": "color",
+          "name": "color2",
+          "defaultValue": "#2D99FF"
+        },
+        {
+          "displayName": "Node Color 3",
+          "controlType": "color",
+          "name": "color3",
+          "defaultValue": "#FF6C40"
+        },
+        {
+          "displayName": "Node Color 4",
+          "controlType": "color",
+          "name": "color4",
+          "defaultValue": "#826AF9"
+        },
+        {
+          "displayName": "Node Color 5",
+          "controlType": "color",
+          "name": "color5",
+          "defaultValue": "#2CD9C5"
+        },
+        {
+          "displayName": "Link Opacity",
+          "controlType": "enumeration",
+          "name": "linkOpacity",
+          "defaultValue": "0.4",
+          "listItems": ["0.2", "0.4", "0.6", "0.8"]
+        }
+      ]
+    }
+  ],
+  "filterSettings": {
+    "masterFilter": { "visible": true, "defaultValue": false },
+    "ignoreMasterFilter": { "visible": true, "defaultValue": false }
+  }
+}
